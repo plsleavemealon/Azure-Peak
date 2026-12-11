@@ -43,7 +43,7 @@
 	var/obj/item/organ/breasts/breasts = owner.getorganslot(ORGAN_SLOT_BREASTS)
 	if(!breasts)
 		return "bikini_f_0"
-	return "bikini_f_[clamp(breasts.breast_size, 0, 9)]"
+	return "bikini_f_[clamp(breasts.breast_size, 0, 12)]"
 
 
 /datum/sprite_accessory/underwear/panties
@@ -62,7 +62,7 @@
 	var/obj/item/organ/breasts/breasts = owner.getorganslot(ORGAN_SLOT_BREASTS)
 	if(!breasts)
 		return "male_leotard"
-	return "female_leotard_[clamp(breasts.breast_size, 0, 9)]"
+	return "female_leotard_[clamp(breasts.breast_size, 0, 12)]"
 
 
 /datum/sprite_accessory/underwear/athletic_leotard
